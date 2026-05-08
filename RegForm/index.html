@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration Form</title>
+</head>
+<body>
+    <h1>User Registration Form</h1>
+    <form id="registrationForm" novalidate>
+        <div>
+            <label for="Fullname">Full Name:</label> <br>
+            <input type="text" id="Fullname" name="Fullname" placeholder="e.g John Okafor" required>
+        </div>
+        <br>
+
+        <div>
+            <label for="email">Email:</label> <br>
+            <input type="email" id="email" name="email" placeholder="e.g john@example.com" required>
+        </div>
+        <br>
+
+        <div>
+            <label for="password">Password:</label> <br>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+        </div>
+        <br>
+
+        <div>
+            <label for="confirmPassword">Confirm Password:</label> <br>
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter your password" required>
+        </div>
+        <br>
+
+        <div>
+            <label for="age">Age:</label> <br>
+            <input type="number" id="age" name="age" placeholder="Enter your age" required> 
+        </div>
+        <br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <script src="../script.js"></script>
+</body>
+</html>
